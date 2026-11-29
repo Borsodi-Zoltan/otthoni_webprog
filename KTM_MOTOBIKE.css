@@ -44,6 +44,44 @@ p {
     padding: 0px 30px;
 }
 
+h2 {
+    font-size: 30px;
+}
+
+h4 {
+    text-align: center;
+    color: white;
+    font-style: italic;
+}
+
+h3 {
+    color: white;
+    margin-top: 50px;
+}
+
+h5 {
+    color: white;
+    text-decoration: underline;
+
+}
+
+hr {
+    border-color: orange;
+    height: 3px;
+    background-color: orange;              
+
+}
+
+.float {
+    clear: both;
+    float: left;
+   
+} 
+
+.margo {
+    margin-top: 400px;
+}
+
         
         
 
