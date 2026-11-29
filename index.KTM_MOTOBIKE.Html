@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KTM MOTOBIKE</title>
+    <link rel="stylesheet" href="KTM_MOTOBIKE.css">
+</head>
+<body>
+     
+<h1  style="background-color: orange; color: black; font-weight: bold; text-align: center; ">KTM </h1>
+ <a href="index.KTM_weboldal.html">Back to the site</a>
+    
+
+<div>
+    <img src="képek/ktm_motobike_fejléc.jpg"  alt="kép" style="display: block; margin: auto;">
+</div>
+
+<h2 style="text-align: center; color: black;">MOTOBIKES</h2>
+
+<p class="gomb"> <button style="margin-top: 50px;" onclick="kiir1()">MOTOCROSS</button></p>
+<p class="gomb"> <button onclick="kiir2()">ENDURO</button></p>  
+<p class="gomb"> <button onclick="kiir8()">NAKED BIKE</button></p>   
+<p class="gomb"> <button onclick="kiir9()">SUPERSPORT</button></p>   
+<p class="gomb"> <button onclick="kiir10()">TRAVEL</button></p>
+
+<p style="margin-top: 100px;" id="szoveg"></p>
+
+ <div id="motocross" style="display: none;">
+
+    <h2>CROSS MOTO</h2>
+
+    <p class="tartalom"> </p>
+
+ </div>
+
+
+
+   
+   
+ <script>
+     function kiir1() {
+               document.getElementById("szoveg").innerHTML  =
+                document.getElementById("motocross").innerHTML
+            }
+     
+            function kiir2() {
+                document.getElementById("szoveg").innerHTML =
+                 document.getElementById("enduro").innerHTML
+            }
+            function kiir8() {
+                document.getElementById("szoveg").innerHTML =
+                 document.getElementById("naked_bike").innerHTML
+            }
+            function kiir9() {
+               document.getElementById("szoveg").innerHTML  =
+                document.getElementById("SUPERSPORT").innerHTML
+            }
+            function kiir10() {
+               document.getElementById("szoveg").innerHTML  =
+                document.getElementById("TRAVEL").innerHTML
+     
+            }
+ </script>
+
+
+
+
+</body>
+</html>

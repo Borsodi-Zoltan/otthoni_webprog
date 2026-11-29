@@ -1,0 +1,51 @@
+body {
+    background-image: url(képek/háttér.jpg);
+     background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+     font-size: larger;
+}
+
+a {
+  color: orange;  
+}
+
+html {
+    scroll-behavior: smooth;  
+}
+
+.gomb {
+    text-align: center;
+           
+}
+
+button {
+    cursor: pointer;
+}
+
+button {
+    background-color: orange;
+    color: black;
+    font-weight: 800;
+}
+
+.tartalom, h2 {
+    color: white;
+    font-size: larger;
+    text-align: center;
+    font-weight: 700;
+    margin-top: 50px;
+  
+
+}
+
+p {
+    padding: 0px 30px;
+}
+
+        
+        
+
+
+        
