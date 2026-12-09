@@ -12,7 +12,8 @@ body {
 }
 
 .gomb {
-    width: 200px;
+    
+    min-width: 180px;
     display: inline-block;
     padding: 10px 20px;
     background-color: orange;
@@ -39,19 +40,12 @@ p {
     margin-top: 10px;
 }
 
-ul {
-    justify-content: center;
-    display: flex;
-    gap: 300px;
-    list-style: none;
-    padding: 0;
-}
 
 #news_leiras {
     
     background-color: gray;
-    width:  220px;
-    height: 200px;
+    min-width:  220px;
+    padding: 60px;
     padding: 10px;
     font-size: large;
     border-top-left-radius: 10px;
@@ -60,9 +54,10 @@ ul {
 }
 
 #motobike_leiras {
+   
     background-color: gray;
-    width: 220px;
-    height: 200px;
+    min-width: 220px;
+   
     padding: 10px;
     font-size: large;
     border-top-left-radius: 10px;
@@ -71,9 +66,10 @@ ul {
 }
 
 #products_leiras {
+    
     background-color: gray;
-    width: 220px;
-    height: 200px;
+    min-width: 220px;
+   
     padding: 10px;
     font-size: large;
     border-top-left-radius: 10px;
@@ -82,9 +78,10 @@ ul {
 }
 
 #history_leiras {
+     
     background-color: gray;
-    width: 220px;
-    height: 200px;
+    min-width: 220px;
+    
     padding: 10px;
     font-size: large;
     border-top-left-radius: 10px;
@@ -100,6 +97,8 @@ h3 {
 
 
 .leiras-sor {
+    margin-left: 40px;
+    margin-right: 40px;
   display: flex;
   justify-content: center; 
   gap: 300px;              
@@ -144,4 +143,12 @@ table {
 td p {
     padding-right: 30px;
     
+}
+
+.fejlec {
+    max-width: 1860px;
+    margin: auto;
+    display: block;
+    margin-left: 10px;
+    margin-right: 10px;
 }
