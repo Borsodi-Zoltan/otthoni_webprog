@@ -84,6 +84,17 @@ hr {
     margin-top: 400px;
 }
 
+#fejlec {
+   
+    max-width: 1800px;
+    display: block; 
+    margin: auto;
+}
+
+img:not(#fejlec ) {
+    width: 600px;
+}
+
         
         
 

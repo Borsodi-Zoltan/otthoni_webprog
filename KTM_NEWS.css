@@ -119,6 +119,12 @@
             margin-top: 50px;
 
         }
+
+        #fejlec {
+            max-width: 1800px;
+            display: block;
+            margin: auto;
+        }
         
 
     
