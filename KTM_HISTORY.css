@@ -1,0 +1,102 @@
+body {
+    background-image: url(képek/háttér.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    text-align: justify;
+    font-size: larger;
+
+}
+
+#fejlec_link{ 
+    color: orange;
+}
+
+ html {
+   scroll-behavior: smooth;
+}
+
+#fejlec {
+    max-width: 1800px;
+    display: block;
+    margin: auto;
+    
+}
+
+table {
+     border-collapse: collapse;
+     background-color: orange;
+     text-align: center;
+     margin: auto;
+}
+
+td, th {
+    border: 2px solid black;
+}
+
+hr {
+    border-color: orange;
+    height: 3px;
+    background-color: orange;              
+}
+
+h3 {
+    margin-top: 100px;
+}
+
+a:not(#fejlec_link) {
+    color: black;
+    text-decoration: none;
+    font-style: italic;
+}
+
+img:not(#fejlec) {
+    width: 600px;
+    max-height: 370px;
+    
+}
+
+.tartalom {
+    color: white;
+    font-size: larger;
+    text-align: center;
+    font-weight: 700;
+    margin-top: 50px;
+    padding-left:  20px;
+    
+}
+
+.float {
+    clear: both;
+    float: right;
+}
+
+.kep-hatter {
+    float: right;
+    background-color: black;
+    color: white;
+    width: 600px;
+    height: 420px;
+    text-align: center;
+  
+}
+
+.margo {
+    margin-top: 200px;
+}
+
+
+li::marker {
+    color: orange;
+}
+
+h3 {
+    color: white;
+}
+
+#back {
+    text-align: right;
+    margin-top: 200px;
+    
+}
